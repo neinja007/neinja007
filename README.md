@@ -2,7 +2,7 @@
 
 - **My homepage: [neinja.dev](https://neinja.dev).**
 - [lateininator.com](https://lateininator.com/dashboard) (the code for this project is [in this public repo](https://github.com/neinja007/lateininator)). You can also visit the [official project page](https://neinja.dev/projects/lateininator-v3).
-- [econspector.com](https://econspector.com). You can also visit the [official project page](https://neinja.dev/projects/econspector-v2).
+- [econspector.org](https://econspector.org). You can also visit the [official project page](https://neinja.dev/projects/econspector-v2).
 - Every subdomain of [neinja.dev](https://neinja.dev) such as [vocabboost.neinja.dev](https://vocabboost.neinja.dev) and [goons-tower-defense.neinja.dev](https://goons-tower-defense.neinja.dev).
 
 # Other random links
