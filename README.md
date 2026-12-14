@@ -1,5 +1,3 @@
-# Hello!
-
 I do things. Maybe some are useful:
 
 - If you make the mistake of learning Latin, check out [Lateininator.com](https://www.lateininator.com) where you can practise words, browse the dictionary, and compete on the leaderboards, all for free!
