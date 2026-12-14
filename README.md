@@ -1,10 +1,9 @@
-# Domains I own
+# Hello!
 
-- **My homepage: [neinja.dev](https://neinja.dev).**
-- [lateininator.com](https://lateininator.com/dashboard) (the code for this project is [in this public repo](https://github.com/neinja007/lateininator)). You can also visit the [official project page](https://neinja.dev/projects/lateininator-v3).
-- [econspector.org](https://econspector.org). You can also visit the [official project page](https://neinja.dev/projects/econspector-v2).
-- Every subdomain of [neinja.dev](https://neinja.dev) such as [vocabboost.neinja.dev](https://vocabboost.neinja.dev) and [goons-tower-defense.neinja.dev](https://goons-tower-defense.neinja.dev).
+I do things. Maybe some are useful:
 
-# Other random links
+- If you make the mistake of learning Latin, check out [Lateininator.com](https://www.lateininator.com) where you can practise words, browse the dictionary, and compete on the leaderboards, all for free!
+- If you want to be an educated citizen or are an economist, go to [EconSpector.org](https://econspector.org)! Here you explore over 825,000 economic data points on an interactive world map, build your own rankings, or analyse your favourite countries!
+- If you want to cheat at Mancala, solve Sudoku fast, get access to an accessible, interactive Tic Tac Toe engine, or want to see a demonstration of the Fourier Series (and much more!) go to [AntonSiligan.com](https://antonsiligan.com/projects)!
 
-[My Lichess profile](https://lichess.org/@/neinja007), [My Chess.com profile](https://chess.com/member/nein_ja_007), [My FIDE profile](https://ratings.fide.com/profile/530011027), [My CV as a PDF (in English)](https://neinja.dev/cv-en.pdf), [My tech stack](https://neinja.dev/tech-stack), [My projects](https://neinja.dev/projects)
+I also [write](https://antonsiligan.com/thoughts) a bit and play [chess](https://antonsiligan.com/chess).
